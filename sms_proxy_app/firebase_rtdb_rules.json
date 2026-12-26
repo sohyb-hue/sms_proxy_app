@@ -1,0 +1,30 @@
+{
+  "rules": {
+    "licenses": {
+      ".read": true,
+      "$licenseKey": {
+        ".write": true
+      }
+    },
+    "device_requests": {
+      ".read": true,
+      "$deviceId": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || root.child('users/' + auth.uid + '/role').val() === 'admin')",
+        ".write": "auth != null && (auth.uid === $uid || root.child('users/' + auth.uid + '/role').val() === 'admin')"
+      }
+    },
+    "sms_queue": {
+      "$proxyId": {
+        ".read": true,
+        ".write": true,
+        ".indexOn": ["status", "senderUid"]
+      }
+    }
+  }
+}

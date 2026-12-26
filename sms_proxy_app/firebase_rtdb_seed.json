@@ -1,0 +1,42 @@
+{
+  "licenses": {
+    "LIC-PROXY-0001": {
+      "status": "active",
+      "type": "proxy",
+      "isAdmin": true,
+      "proxyId": "proxy_01",
+      "customerName": "الإدارة الرئيسية",
+      "allowedPhone": "+967770000001",
+      "assignedUid": "w7ZrBih0JsZ19ksatOEgRZNv2fP2",
+      "boundDeviceId": "",
+      "maxDevices": 1,
+      "expiresAt": 1893456000000,
+      "createdAt": 1766000000000
+    }
+  },
+  "users": {
+    "w7ZrBih0JsZ19ksatOEgRZNv2fP2": {
+      "email": "sohybmoh@sohyb.com",
+      "role": "admin",
+      "isAdmin": true,
+      "licenseKey": "LIC-PROXY-0001",
+      "proxyId": "proxy_01",
+      "online": false,
+      "lastHeartbeat": 0
+    }
+  },
+  "device_requests": {},
+  "sms_queue": {
+    "proxy_01": {
+      "msg_test_001": {
+        "senderUid": "client_test_uid",
+        "to": "+967770000001",
+        "body": "رسالة تجريبية من البوابة",
+        "status": "queued",
+        "error": null,
+        "createdAt": 1766000000000,
+        "updatedAt": 1766000000000
+      }
+    }
+  }
+}
